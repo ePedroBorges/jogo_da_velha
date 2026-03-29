@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <link rel="stylesheet" href="src/style.css">
+    
+    <title>Jogo da Velha</title>
+
+</head>
+
+<body>
+
+    <main>
+
+        <h1>Jogo da Velha</h1>
+        <p>Jogo da Velha é um jogo de tabuleiro para dois jogadores,
+
+        <div class="tabuleiro">
+
+            <div id="1" class="quadrado" onclick="escolherQuadrado(1)">-</div>
+            <div id="2" class="quadrado" onclick="escolherQuadrado(2)">-</div>  
+            <div id="3" class="quadrado" onclick="escolherQuadrado(3)">-</div> 
+
+
+            <div id="4" class="quadrado" onclick="escolherQuadrado(4)">-</div> 
+            <div id="5" class="quadrado" onclick="escolherQuadrado(5)">-</div>
+            <div id="6" class="quadrado" onclick="escolherQuadrado(6)">-</div>
+    
+            <div id="7" class="quadrado" onclick="escolherQuadrado(7)">-</div>
+            <div id="8" class="quadrado" onclick="escolherQuadrado(8)">-</div>
+            <div id="9" class="quadrado" onclick="escolherQuadrado(9)">-</div>
+
+            
+        </div>
+
+            <div class="jogadores">
+
+                <div class="jogador">
+                <label>Jogador:</label>
+                <label id="jogador-selecionado""></label>
+
+             </div>
+
+             <div class="vencedor">
+
+                 <label>Vencedor:</label>
+                 <label id="vencedor-selecionado"></label>
+
+             </div>
+
+        </div>
+
+        <div class="jogo">
+
+            <button class="reiniciar">Reiniciar</button>
+            
+        </div>
+
+    </main>
+
+    <footer>
+     
+        <p>Desenvolvido por <a href="https://www.linkedin.com/in/epedroborges/" target="_blank">Pedro Borges</a></p>
+   
+    </footer>
+
+    <script src="src/script.js"></script>
+
+</body>
+</html>

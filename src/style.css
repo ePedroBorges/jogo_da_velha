@@ -1,0 +1,60 @@
+* {
+    text-align: center;
+    background: rgba(230, 230, 230, 0);
+    color: #0a015f;
+}
+
+.tabuleiro {
+    display: grid;
+    grid-template-columns: repeat(3, auto);
+    gap: 5px;
+    justify-content: center;
+    margin: 20px 0;
+}
+
+.quadrado {
+    text-align: center;
+    width: 50px;
+    background:#0a015f;
+    color:  #fff;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px;
+    font-size: 60px;
+    cursor: pointer;
+}
+
+.quadrado:hover {
+    background: #fff;
+    color: #0a015f;
+    border: 1px solid #0a015f;
+}
+
+.jogadores {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.jogador, .vencedor {
+    font-size: 30px;
+    margin-top: 10px;
+}
+
+button {
+    margin: 15px;
+    width: 100px;
+    height: 30px;
+    background: #fff;
+    color: #0a015f;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #0a015f;
+    color: #fff;
+}
